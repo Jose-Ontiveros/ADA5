@@ -33,7 +33,7 @@ javadoc -d docs -author -version -encoding UTF-8 -charset UTF-8 src/main/java/Ge
 
 ### Pruebas agregadas
 
-`GestorInventarioTest` con 17 pruebas en formato AAA, sin `if` ni ciclos:
+`GestorInventarioTest` con 4 pruebas en formato AAA, sin `if` ni ciclos:
 
 - Casos normales: descuento común, cliente frecuente, stock mayor, código válido.
 - Casos límite: descuento 0% y 100%, descuento negativo y mayor a 100, precio negativo, stock exacto, cantidad 0, stock negativo, categoría nula y vacía, lote 0 y negativo.
